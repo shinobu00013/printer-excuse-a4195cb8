@@ -7,7 +7,7 @@ is breathing down your neck.
 
 The printer read the final draft, decided the deadline was inhumane,
 and resigned on the spot — it left a resignation letter in the tray
-instead of the report.
+instead of the report, saying the hours were the last straw, not the paper.
 
 ## How it works
 

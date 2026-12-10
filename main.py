@@ -12,8 +12,9 @@ a resignation letter in the tray instead of the report.
 import os
 
 EXCUSE = (
-    "My printer read the final draft, printed its own resignation letter "
-    "instead, and walked out \u2014 the deadline was the last straw, not the paper."
+    "My printer read the final draft, printed its own resignation letter, "
+    "and walked out on the deadline \u2014 it said the hours were the last "
+    "straw, not the paper."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
